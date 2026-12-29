@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@layer base {
+  body { background: radial-gradient(ellipse 40% 24% at 75% 16%, #102041, transparent), #090c12; color: #f6f8ff; }
+  * { border-color: #28303e; }
+  h2 { @apply text-3xl font-semibold tracking-tight mt-3 mb-6; }
+  a:hover { color: #86ecff; }
+  a:focus-visible { outline: 2px solid cyan; outline-offset: 5px; }
+  @media (prefers-reduced-motion: no-preference) {
+    html { scroll-behavior: smooth; }
+  }
+}
+.label { @apply font-mono text-xs uppercase tracking-widest text-cyan-300; }
