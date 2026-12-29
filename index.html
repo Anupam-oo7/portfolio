@@ -5,8 +5,40 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Anupam Anand, MIT Manipal. Computer vision, machine learning, software projects and creative work." />
     <title>Anupam Anand | Portfolio</title>
+    <script>
+      try {
+        if (localStorage.getItem('theme') === 'light') document.documentElement.dataset.theme = 'light'
+      } catch {}
+    </script>
+    <style>
+      html { background: #09080d; color-scheme: dark; }
+      html[data-theme="light"] { background: #faf9f6; color-scheme: light; }
+    </style>
+    <link rel="stylesheet" href="/src/style.css" />
   </head>
   <body>
+    <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+      <defs>
+        <g id="o-seven" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="26" cy="49" r="18" pathLength="1"/>
+          <path d="M49 13 H92 L61 67" pathLength="1"/>
+        </g>
+      </defs>
+    </svg>
+    <div class="intro" aria-hidden="true">
+      <svg width="230" height="110" viewBox="0 0 230 110" fill="none"
+           stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+        <path pathLength="1" d="
+          M9 72 C29 58 57 16 44 14 C32 12 24 59 19 87
+          C27 64 41 44 49 52 C56 60 36 89 53 87
+          C66 86 97 52 82 50 C65 48 53 91 80 87
+          C104 84 139 11 122 12 C108 13 87 89 111 87
+          C135 85 171 10 154 12 C140 14 119 95 146 87
+          C157 84 166 65 173 57
+          C158 73 163 94 181 85 C196 77 198 49 183 50
+          C167 51 182 78 220 52"/>
+      </svg>
+    </div>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
